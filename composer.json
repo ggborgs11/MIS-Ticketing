@@ -1,0 +1,13 @@
+{
+  "name": "yumex/mis-ticketing",
+  "description": "Fresh YUMEX MIS Ticketing System",
+  "type": "project",
+  "require": {
+    "php": ">=8.2",
+    "ext-pdo": "*",
+    "ext-json": "*"
+  },
+  "autoload": {
+    "psr-4": {"App\\": "app/"}
+  }
+}
